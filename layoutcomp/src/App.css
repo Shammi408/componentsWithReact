@@ -1,0 +1,129 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #f7f7fb;
+}
+
+.pricing-page {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.pricing-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 24px;
+}
+
+.pricing-title {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #a855f7; /* purple-ish */
+}
+
+.pricing-subtitle {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 16px 0 8px;
+}
+
+.pricing-list {
+  margin-top: 8px;
+}
+
+/* Each row (plan) */
+.plan-row {
+  display: flex;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e7eb;
+  gap: 40px;
+}
+
+/* Left: plan name */
+.plan-title {
+  flex: 0 0 120px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Middle: features */
+.plan-features {
+  list-style: none;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.check-icon {
+  font-size: 14px;
+  color: #10b981; /* green */
+}
+
+.plan-price {
+  flex: 0 1 140px;
+  font-size: 28px;
+  font-weight: 870;
+  color: #111827;
+}
+
+.plan-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #a855f7, #8b5cf6);
+  color: white;
+}
+
+.plan-btn:hover {
+  opacity: 0.9;
+}
+
+/* Small screens */
+@media (max-width: 700px) {
+  .pricing-header {
+    flex-direction: column;
+  }
+
+  .plan-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .plan-action {
+    align-items: flex-start;
+  }
+}
